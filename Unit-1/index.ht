@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>T Seeta - Personal Profile</title>
+</head>
+<body>
+  
+  <h1>T Seeta</h1>
+  <p>I am a <b>B.Tech CSE student</b> at <i>Rungta International Skills University</i>.
+     I am <u>learning web development</u>. I love Technology and Programming and so much curious about how technology is changing our world!!</p>
+
+  <h2>Educational Qualifications</h2>
+  <ol>
+    
+    <li>B.Tech CSE (pursuing)</li>
+    <li>Class 12, Shahid Smarak Atmanand Schhol Raipur, 2026, Grades: 95%</li>
+    <li>Class 10, Pragati Vidyalaya, 2024, Grades: 92%</li>
+  </ol>
+</body>
+</html>
